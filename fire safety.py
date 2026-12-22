@@ -63,7 +63,7 @@ class JetFire:
         return (molecular_mass * pressure) / (self.gas_constant * temperature)
 
     def density_on_exit(self, rho_v):
-        return rho_v * (2 / (self.gamma + 1)) ** (self.gamma / (self.gamma - 1))
+        return rho_v * (2 / (self.gamma + 1)) ** (1 / (self.gamma - 1))
 
     def velocity_on_exit(self):
         return sqrt((2 * self.gamma) / (self.gamma + 1) * self.gas_constant_i * self.temp_v)
